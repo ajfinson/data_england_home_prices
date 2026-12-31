@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Nottingham home values</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap"><link rel="stylesheet" href="style.css"></head><body>
+<header class="hero"><div class="wrap"><div>
+<p class="by"><span id="me"></span> · Azimuth Applied Economics &amp; Data Research assessment</p>
+<h1>What is a Nottingham home worth, and how sure can we be?</h1>
+<p style="margin-top:16px">I matched ten years of home sales to energy certificates, then used them to value homes, measure uncertainty, track the market and stress-test a loan book.</p>
+<dl class="stats"><div><dt>97.5%</dt><dd>of sales matched to a certificate</dd></div><div><dt>9.3%</dt><dd>typical valuation error</dd></div><div><dt>+63%</dt><dd>home values since early 2016</dd></div><div><dt>24%</dt><dd>loan shortfall in a severe downturn, if every home were sold</dd></div></dl>
+</div><div class="map"><div class="tools"><div class="seg" id="mode" role="group" aria-label="Colour homes by"></div><div class="seg" id="kind" role="group" aria-label="Property type"></div></div>
+<div class="canvas"><canvas id="map" role="img" aria-label="Map of 6,720 valued homes in Nottingham. Use the button below to step through homes."></canvas><div class="zoom"><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button></div></div>
+<div class="key" id="key"></div></div></div></header>
+<div class="home" aria-live="polite"><div class="wrap" id="home"></div></div>
+<nav aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+<main id="main" class="wrap"></main>
+<footer class="end"><div class="wrap"><h2>What I would do next</h2><div class="two">
+<div><ol><li>Add condition data, the largest gap in the valuations.</li><li>Fix the overconfidence on flats and new builds, then test on fresh sales.</li><li>Extend to neighbouring districts for more flats and large homes.</li><li>Replace the forced-sale benchmark with a lender’s own results.</li></ol></div>
+<div><h3>Main limits</h3><p>This covers one city. A sale price is not always full market value. Homes without a certificate are missing. The loans are invented.</p><h3>How it was made</h3><p>I used Claude, an AI assistant, for the code and analysis. <span id="code"></span></p></div>
+<div><h3>Privacy</h3><p>No addresses or postcodes are shown. Dots are placed at random within a 200 m square, prices are rounded to £5,000, sizes to 5 m² and dates to the quarter. The underlying sales are public records.</p></div>
+<div><h3>Sources</h3><p>Contains HM Land Registry data © Crown copyright and database right 2026, licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Contains OS data © Crown copyright and database rights 2026. Contains Royal Mail data © Royal Mail copyright and database right 2026. Source: Office for National Statistics, licensed under the Open Government Licence v3.0. Energy certificates and deprivation data: Ministry of Housing, Communities and Local Government. Rates and lending data: Bank of England and FCA. Tram stops: Department for Transport.</p>
+<p>Research used: <a href="https://www.europeanavmalliance.org/files/eaa/Downloads/EAA_Standards_3rd_Edition.pdf">European AVM Alliance standards</a>, <a href="https://www.bankofengland.co.uk/working-paper/2025/monetary-transmission-through-the-housing-sector">Bank of England on rates and house prices</a>, <a href="https://www.bankofengland.co.uk/stress-testing/2025/key-elements-bank-capital">2025 stress test</a>, <a href="https://www.prarulebook.co.uk/guidance/supervisory-statements/ss11-13--internal-ratings-based-irb-approaches/03-09-2025">PRA SS11/13</a>.</p></div></div></div></footer>
+<script src="data/site.js"></script><script src="data/homes.js"></script><script src="content.js"></script><script src="app.js"></script></body></html>
